@@ -32,3 +32,5 @@ Follow these steps to run the project locally:
    git clone [https://github.com/PrAkharrrr28/WaterTracker.git](https://github.com/PrAkharrrr28/WaterTracker.git)
 
  https://github.com/PrAkharrrr28/WaterTracker/blob/main/assets/WaterTracker_01_login%20(1).png
+
+https://github.com/PrAkharrrr28/WaterTracker/blob/main/assets/WaterTracker_02_home%20(1).png
